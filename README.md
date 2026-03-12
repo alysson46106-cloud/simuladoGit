@@ -1,0 +1,2 @@
+# simuladoGit
+Simulado de git
